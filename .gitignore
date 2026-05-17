@@ -1,0 +1,16 @@
+# R
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+
+# Data mentah (jangan diupload ke GitHub — terlalu besar)
+data/raw/
+
+# Output grafik dan tabel (bisa diregenerasi dari kode)
+output/figures/
+output/tables/
+
+# OS
+.DS_Store
+Thumbs.db
