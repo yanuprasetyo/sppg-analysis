@@ -1,7 +1,7 @@
 # Analisis Ketimpangan Distribusi Dapur SPPG di Indonesia
 
-> Kode R untuk mereproduksi seluruh analisis dalam paper:
-> **"Ketimpangan Distribusi Dapur Satuan Pelayanan Pemenuhan Gizi (SPPG) di Indonesia: Analisis Deskriptif dan Pengukuran Indeks Gini dengan Normalisasi Populasi"**
+> Kode R untuk mereproduksi seluruh analisis:
+> **"Ketimpangan Distribusi Dapur Satuan Pelayanan Pemenuhan Gizi (SPPG) di Indonesia: Analisis Deskriptif dan Pengukuran Indeks Gini"**
 
 ---
 
@@ -141,16 +141,7 @@ renv::restore()   # menginstall versi paket yang persis sama
 
 ## Sitasi
 
-Jika Anda menggunakan kode atau data dalam penelitian Anda, mohon sitasi paper kami:
-
-```
-[Nama Penulis]. (2025). Ketimpangan Distribusi Dapur Satuan Pelayanan 
-Pemenuhan Gizi (SPPG) di Indonesia: Analisis Deskriptif dan Pengukuran 
-Indeks Gini dengan Normalisasi Populasi. [Nama Jurnal]. 
-doi: [DOI akan diisi setelah publikasi]
-```
-
----
+.....
 
 ## Lisensi
 
@@ -161,5 +152,5 @@ Data BPS tunduk pada ketentuan penggunaan BPS. Data SPPG merupakan data publik d
 
 ## Kontak
 
-Pertanyaan atau saran: [email@institusi.ac.id]  
+Pertanyaan atau saran: [yanu005@brin.go.id]  
 Issues: silakan buka [GitHub Issues](https://github.com/USERNAME/sppg-analysis/issues)
